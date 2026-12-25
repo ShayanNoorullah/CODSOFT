@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodSoft Internship Tasks · Shayan Noorullah</title>
+<meta name="description" content="Three CodSoft internship programs, rebuilt for the browser: a calculator, a number guessing game and tic-tac-toe.">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><h1>CodSoft Internship Tasks</h1><p>The three C++ console programs from the internship, playable in the browser.</p></div>
+  </header>
+  <div class="grid three">
+    <section class="card">
+      <h2>Calculator</h2>
+      <p class="muted small">Add or multiply a list of numbers, or subtract, divide and find the remainder of two.</p>
+      <label for="op">Operation</label>
+      <select id="op"><option value="add">Addition</option><option value="sub">Subtraction</option><option value="mul">Multiplication</option><option value="div">Division</option><option value="mod">Remainder (mod)</option></select>
+      <label for="nums" id="numsLabel">Numbers, separated by commas or spaces</label>
+      <input id="nums" placeholder="e.g. 12, 7.5, 3">
+      <button class="primary" id="calc">Calculate</button>
+      <div class="result" id="calcOut" aria-live="polite"></div>
+    </section>
+    <section class="card">
+      <h2>Number guessing</h2>
+      <p class="muted small">Pick a level, then guess the hidden number. You'll be told if you're too high or too low.</p>
+      <div class="row lv" role="radiogroup">
+        <label><input type="radio" name="lv" value="10" checked> 0–9</label>
+        <label><input type="radio" name="lv" value="100"> 0–99</label>
+        <label><input type="radio" name="lv" value="1000"> 0–999</label>
+      </div>
+      <div class="row"><input id="guess" type="number" min="0" placeholder="Your guess" style="flex:1"><button class="primary" id="guessBtn">Guess</button></div>
+      <div class="result" id="guessOut" aria-live="polite">Make your first guess.</div>
+      <button id="newGame">New game</button>
+    </section>
+    <section class="card">
+      <h2>Tic-tac-toe</h2>
+      <p class="muted small">Two players take turns on one screen. X goes first.</p>
+      <div class="board" id="board" role="grid" aria-label="Tic-tac-toe board"></div>
+      <div class="result" id="tttOut" aria-live="polite">X to move</div>
+      <div class="row"><button id="tttReset">Restart</button><span class="muted small" id="score">X 0 · O 0 · Draws 0</span></div>
+    </section>
+  </div>
+  <footer class="foot"><span>Shayan Noorullah</span><a href="https://github.com/ShayanNoorullah/CODSOFT">Source on GitHub</a><a href="https://shayannoorullah.tech">shayannoorullah.tech</a></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

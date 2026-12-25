@@ -1,0 +1,10 @@
+.three{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card h2{font-size:1.1rem;margin:0 0 4px}.small{font-size:.88rem;margin-top:0}
+.card{display:flex;flex-direction:column;gap:10px}
+.result{min-height:48px;padding:12px;border-radius:9px;background:var(--panel2);font-variant-numeric:tabular-nums}
+.result.good{color:var(--ok)}.result.bad{color:var(--bad)}
+.lv label{color:var(--text);display:flex;gap:5px;align-items:center;font-size:.92rem}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;aspect-ratio:1;max-width:260px;width:100%;margin:0 auto}
+.board button{font-size:2rem;font-weight:700;padding:0;aspect-ratio:1}
+.board button.x{color:var(--accent)}.board button.o{color:var(--warn)}
+.board button.win{background:color-mix(in srgb,var(--ok) 22%,var(--panel2))}
